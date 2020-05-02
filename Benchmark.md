@@ -27,6 +27,8 @@ Mostly popular with singles up to 30 years old. Uses swiping between other users
 * super like, an action you can do once a day with a free account if you really like someone, the super liked user will get notified.
 * Top pics, a list of 10 or more people depending on if you have premium or not who you like.
 
+![Style guide for Tinder](img\datingAppStylesheets_Tinder.png "Style guide for Tinder")
+
 ## Badoo 💜
 Badoo is one of the world largest dating networks. It is mostly used by people that age from 18 to 29.
 You use swiping between other users to get a match with another user. The app operates on a freemium model.
