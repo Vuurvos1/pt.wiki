@@ -19,9 +19,8 @@
 
 ## Jobstorys
 
-<!-- As a user I want to meet people who live within a radius of 30 km from me
-As a user, I want to talk to people I've been matched with
-As a user I want to be able to link my social media account
-As a user I want to specify who I am looking for (male | female)
-As a user I want to be able to adjust my profile with information about myself -->
-
+* As a user I want to communicate with other users
+* As a user I want to share media with other users
+* As a user I want to specify who I am looking for
+* As a user I want to be able to filter the people that are potential matches
+* As a user I want to be able to customize my profile
