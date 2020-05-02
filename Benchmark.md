@@ -29,6 +29,7 @@ Mostly popular with singles up to 30 years old. Uses swiping between other users
 
 ![Style guide for Tinder](images/datingAppStylesheets_Tinder.png "Style guide for Tinder")
 
+
 ## Badoo 💜
 Badoo is one of the world largest dating networks. It is mostly used by people that age from 18 to 29.
 You use swiping between other users to get a match with another user. The app operates on a freemium model.
@@ -55,6 +56,8 @@ You use swiping between other users to get a match with another user. The app op
 * liking
 * 'Don't just swipe right' a feature similar to Super likes in Tinder
 * list of people within a certain range you can like
+
+![Style guide for Badoo](images/datingAppStylesheets_Badoo.png "Style guide for Badoo")
 
 
 ## Happn ⚡
@@ -84,6 +87,8 @@ Happn is a location-based mobile dating app that allows users to like or dislike
 * send a 'charm' to the other user to get attention 
 * searching happens by being within 250 meters of another user
 
+![Style guide for Happn](images/datingAppStylesheets_Happn.png "Style guide for Happn")
+
 
 ## Relatieplanet 🪐
 Relatieplanet is a dating site for everyone. Filter matches based on your interests. The app is freemium, you can use the most basic features without paying but if you want to send a message you have to get a paid membership for example.
@@ -106,3 +111,5 @@ Relatieplanet is a dating site for everyone. Filter matches based on your intere
 
 **Playful user interactions:**
 * liking
+
+![Style guide for Relatieplanet](images/datingAppStylesheets_Relatieplanet.png "Style guide for Relatieplanet")
