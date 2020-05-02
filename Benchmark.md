@@ -83,7 +83,7 @@ Happn is a location-based mobile dating app that allows users to like or dislike
 * searching happens by being within 250 meters of another user
 
 
-## Relatieplanet.nl 🪐
+## Relatieplanet 🪐
 Relatieplanet is a dating site for everyone. Filter matches based on your interests. The app is freemium, you can use the most basic features without paying but if you want to send a message you have to get a paid membership for example.
 
 **User intentions:**
