@@ -115,6 +115,18 @@ console.log(byTagName(para, "span").length);
 // → 2
 ```
 
+## Progressive enhancement in my own app
+In the following images, you will see how I am going to implement progressive enhancement in my dating app. 
+
+**A HTML only version**
+![How the page will look with only HTML](images/progressiveEnhancementHtml.png "How the page will look with only HTML")
+
+**With HTML and CSS**
+![How the page will look with HTML and CSS](images/progressiveEnhancementHtmlCss.png "How the page will look with HTML and CSS")
+
+**And finally HTML, CSS and javascript**
+![How the page will look with HTML, CSS and JS](images/progressiveEnhancementHtmlCss.png "How the page will look with HTML, CSS and JS")
+
 
 ## Sources
 Haverbeke., M. (z.d.). JavaScript and the Browser :: Eloquent JavaScript. Geraadpleegd op 11 mei 2020, van https://eloquentjavascript.net/13_browser.html
