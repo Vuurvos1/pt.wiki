@@ -2,7 +2,7 @@
 This page contains information on how my dating app will function and look
 
 ## Chosen job story
-Once I have met someone I like, I want to be able to send them a message from any device to start a conversation. I also want these messages to be secure so no one else can read them.
+When I have met someone I like. I want to be able to send them a message from any device to start a conversation. So I can find out more about the other person. I also want these messages to be secure so no one else can read them.
 
 ## What do I need for my job story?
 
