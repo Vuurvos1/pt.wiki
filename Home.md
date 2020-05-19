@@ -1,3 +1,5 @@
-Welcome to the datingAppFeature wiki!
+Welcome to my Dating App Feature wiki! 👋
 
-There will be more information on this page
+You can read stuff about my progress and documentation for the Dating App, for this project, I will be making a chat app for a dating app.
+
+Maybe start by taking a look at [this](https://github.com/Vuurvos1/projectTech/wiki/Benchmark) page
