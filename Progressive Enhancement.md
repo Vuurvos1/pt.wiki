@@ -128,7 +128,7 @@ In the following images, you will see how I am going to implement progressive en
 ![How the page will look with HTML, CSS and JS](images/progressiveEnhancementHtmlCss.png "How the page will look with HTML, CSS and JS")
 
 ### Wireflow
-![Wireflow of chat function in my dating app](images/wireflowV1.png.png "Wireflow of chat function in my dating app")
+![Wireflow of chat function in my dating app](images/wireflowV1.png "Wireflow of chat function in my dating app")
 
 
 ## Sources
