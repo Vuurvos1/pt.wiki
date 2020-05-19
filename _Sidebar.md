@@ -5,3 +5,4 @@
 
 **Week 2**
 * [Style guide](https://github.com/Vuurvos1/projectTech/wiki/Style-Guide)
+* [Progressive Enhancement](https://github.com/Vuurvos1/projectTech/wiki/Progressive-Enhancement)
