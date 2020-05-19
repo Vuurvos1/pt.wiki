@@ -1,4 +1,4 @@
-[Home](https://github.com/Vuurvos1/projectTech/wiki) \
+[Home](https://github.com/Vuurvos1/projectTech/wiki)
 
 ## Week 1
 * [Benchmark research](https://github.com/Vuurvos1/projectTech/wiki/Benchmark)
