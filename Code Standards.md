@@ -2,10 +2,10 @@
 
 ## Editor
 **Some of the available editors**
-* Visual Studio Code
-* Sublime
-* Atom
-* Brackets
+* [Visual Studio Code](https://code.visualstudio.com/)
+* [Sublime](https://www.sublimetext.com/)
+* [Atom](https://atom.io/)
+* [Brackets](http://brackets.io/)
 
 ### Visual Studio Code
 * Open-source
