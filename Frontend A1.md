@@ -1,6 +1,6 @@
 ## Scopes
 
-There are 2 types of scopes in Javascript, the global scope and local scope.
+There are 2 types of scopes in Javascript, the global and local scope.
 
 ```js
 function friedShrimp() {
@@ -25,13 +25,11 @@ function friedShrimp() {
 friedShrimp();
 ```
 
-As you can see in the examples above, if you create a variable inside of a function it can't be read outside of this function so it is in a local scope.
-If the variable is declared outside of a function it will excist in the global scope and can be used outside and inside a function.
+As you can see in the examples above. If you create a variable inside a function it can't be read outside of this function, so it is in a local scope. If the variable is declared outside of a function it will exist in the global scope and can be used outside and inside a function.
 
 ## Context
 
-This is a Javascript keyword that refrences another value. Usually an object that resembles the current excution context.
-This referst to the global enviroment like the browser or when inside a function it refrences the object calling the funtion
+This is a Javascript keyword that references another value. Usually, an object that resembles the current execution context, `this` refers to the global environment like the browser, or when inside a function `this` references the object calling the function.
 
 ### Defealt this
 
@@ -106,7 +104,7 @@ function outer() {
 outer();
 ```
 
-In the example above we have 2 functions: `outer` and `inner`. The inner funtion will have acces to the variables of the function it lives in because of closure. How it works:
+In the example above we have 2 functions: `outer` and `inner`. The inner function will have access to the variables of the outer function. How it works:
 
 1. `x` is created and is assigned '🚀'
 2. `return inner()` starts the function `inner()`
