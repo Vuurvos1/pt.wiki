@@ -31,7 +31,7 @@ As you can see in the examples above. If you create a variable inside a function
 
 This is a Javascript keyword that references another value. Usually, an object that resembles the current execution context, `this` refers to the global environment like the browser, or when inside a function `this` references the object calling the function.
 
-### Defealt this
+### Default this
 
 ```js
 let x = this;
@@ -59,7 +59,7 @@ console.log(func());
 // logs undefined
 ```
 
-### This refering to an object
+### This referring to an object
 
 ```js
 function funky() {
@@ -109,7 +109,7 @@ In the example above we have 2 functions: `outer` and `inner`. The inner functio
 1. `x` is created and is assigned '🚀'
 2. `return inner()` starts the function `inner()`
 3. `y` is created and is assigned '🦐'
-4. `x` and `y` get combinned and logged to the console
+4. `x` and `y` get combined and logged to the console
 
 ## Hoisting
 
