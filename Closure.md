@@ -30,7 +30,63 @@ If the variable is declared outside of a function it will excist in the global s
 
 ## Context
 
+This is a Javascript keyword that refrences another value. Usually an object that resembles the current excution context.
+This referst to the global enviroment like the browser or when inside a function it refrences the object calling the funtion
+
+### Defealt this
+
 ```js
+let x = this;
+console.log(x); // global window object
+```
+
+```js
+function func() {
+  return this;
+}
+
+console.log(func());
+// logs the global window object
+```
+
+### Strict this
+
+```js
+'use strict';
+function func() {
+  return this;
+}
+
+console.log(func());
+// logs undefined
+```
+
+### Strict refering to an object
+
+```js
+function funky() {
+  console.log(this);
+  // logs the shrimp object
+}
+
+const shrimp = {
+  shape: '🦐',
+  funky,
+};
+
+shrimp.funky();
+```
+
+### This in a new object
+
+```js
+function Shrimp(name) {
+  this.name = name;
+  console.log(this);
+  // logs an object containing {name: "Shrimpy"}
+}
+
+const myShrimp = new Shrimp('Shrimpy');
 ```
 
 ## Closures
@@ -42,7 +98,7 @@ function outer() {
   let x = '🚀';
   function inner() {
     let y = '🦐';
-    console.log(`${x} ${y}`); //expected '🚀 🦐', space shrimp epic 👨‍🚀
+    console.log(`${x} ${y}`); //expected '🚀 🦐', epic space shrimp 👨‍🚀
   }
   return inner();
 }
@@ -76,3 +132,9 @@ https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4
 https://www.w3schools.com/js/js_scope.asp
 
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
+
+http://ryanmorr.com/understanding-scope-and-context-in-javascript/
+
+https://www.youtube.com/watch?v=YOlr79NaAtQ
