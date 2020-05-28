@@ -8,6 +8,7 @@
 - [Progressive Enhancement](https://github.com/Vuurvos1/projectTech/wiki/Progressive-Enhancement)
 - [Jobstorys](https://github.com/Vuurvos1/projectTech/wiki/Jobstory)
 - [Code Standards](https://github.com/Vuurvos1/projectTech/wiki/Code-Standards)
+- [Frontend A1](https://github.com/Vuurvos1/projectTech/wiki/Frontend-A1)
 
 ## Summarys
 

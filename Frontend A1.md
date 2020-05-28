@@ -61,7 +61,7 @@ console.log(func());
 // logs undefined
 ```
 
-### Strict refering to an object
+### This refering to an object
 
 ```js
 function funky() {
@@ -127,14 +127,14 @@ As you can see in the example above you can assign '🦐' to the shrimp variable
 
 ## Sources
 
-https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4
+Closures. (2020, May 16). Retrieved May 28, 2020, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
 
-https://www.w3schools.com/js/js_scope.asp
+Fireship. (2020, March 27). What is THIS in JavaScript? in 100 seconds. Retrieved May 28, 2020, from https://www.youtube.com/watch?v=YOlr79NaAtQ
 
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+JavaScript Scope. (n.d.). Retrieved May 28, 2020, from https://www.w3schools.com/js/js_scope.asp
 
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
+Morr, R. (2013, August 16). Understanding Scope and Context in JavaScript | Ryan Morr. Retrieved May 28, 2020, from http://ryanmorr.com/understanding-scope-and-context-in-javascript/
 
-http://ryanmorr.com/understanding-scope-and-context-in-javascript/
+Ram, P. (2019, August 29). A simple guide to help you understand closures in JavaScript. Retrieved May 28, 2020, from https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4
 
-https://www.youtube.com/watch?v=YOlr79NaAtQ
+this. (2020, May 23). Retrieved May 28, 2020, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
