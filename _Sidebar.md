@@ -1,9 +1,9 @@
 [Home](https://github.com/Vuurvos1/projectTech/wiki)
 
-# Project Tech
-* [Benchmark research](https://github.com/Vuurvos1/projectTech/wiki/Benchmark)
-* [Dating ideas](https://github.com/Vuurvos1/projectTech/wiki/Dating-Ideas)
+## Project Tech
 
+- [Benchmark research](https://github.com/Vuurvos1/projectTech/wiki/Benchmark)
+- [Dating ideas](https://github.com/Vuurvos1/projectTech/wiki/Dating-Ideas)
 
 * [Style guide](https://github.com/Vuurvos1/projectTech/wiki/Style-Guide)
 * [Progressive Enhancement](https://github.com/Vuurvos1/projectTech/wiki/Progressive-Enhancement)
@@ -11,3 +11,7 @@
 * [Jobstorys](https://github.com/Vuurvos1/projectTech/wiki/Jobstory)
 * [Code Standards](https://github.com/Vuurvos1/projectTech/wiki/Code-Standards)
 
+## Summarys
+
+- [Javascript and the browser](https://github.com/Vuurvos1/projectTech/wiki/Progressive-Enhancement#chapter-13-javascript-and-the-browser)
+- [Document object model](https://github.com/Vuurvos1/projectTech/wiki/Progressive-Enhancement#chapter-14-the-document-object-model)
