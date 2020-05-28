@@ -6,7 +6,7 @@ Progressive enhancement is a principle withing web development where websites wi
 
 In progressive enhancement, a website or web application is first developed for outdated browsers, surfing while you have disabled certain systems such as JavaScript, various screen resolutions, or a slow connection.
 
-Additional functionality that enriches the user experience is added as a layer on top of the basic version
+Additional functionality that enriches the user experience is added as a layer on top of the basic version.
 
 ## Progressive enhancement in my own app
 
