@@ -14,3 +14,4 @@
 
 - [Javascript and the browser](https://github.com/Vuurvos1/projectTech/wiki/Progressive-Enhancement#chapter-13-javascript-and-the-browser)
 - [Document object model](https://github.com/Vuurvos1/projectTech/wiki/Progressive-Enhancement#chapter-14-the-document-object-model)
+- [Looping code](https://github.com/Vuurvos1/projectTech/wiki/Looping)
