@@ -46,14 +46,11 @@ first();
 console.log('Inside Global Execution Context');
 ```
 
-|                     |                     |                      |                     |                     |
-| :-----------------: | :-----------------: | :------------------: | :-----------------: | :-----------------: |
-|                     |                     | Second() function \  |                     |                     |
-|                     |                     |  execution context   |                     |                     |
-|                     | First() function \  | First() function \   | First() function \  |                     |
-|                     |  execution context  |  execution context   |  execution context  |                     |
-| Global execution \  | Global execution \  | Global execution \   | Global execution \  | Global execution \  |
-|       context       |       context       |       context        |       context       |       context       |
+|                               |                                         |                                          |                                         |                               |
+| :---------------------------: | :-------------------------------------: | :--------------------------------------: | :-------------------------------------: | :---------------------------: |
+|                               |                                         | Second() function <br> execution context |                                         |                               |
+|                               | First() function <br> execution context | First() function <br> execution context  | First() function <br> execution context |                               |
+| Global execution <br> context |      Global execution <br> context      |      Global execution <br> context       |      Global execution <br> context      | Global execution <br> context |
 
 When this code gets loaded in the browser a global execution context is created and pushes it to the current execution stack. Once JavaScript encounters the `first()` function, it creates a new execution context and pushes it to the top of the stack.
 
